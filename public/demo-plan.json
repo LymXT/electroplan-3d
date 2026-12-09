@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "name": "Однокімнатна квартира 51 м² (Демо)",
+  "ceilingHeight": 2.7,
+  "rooms": [
+    {
+      "id": "room-living-kitchen",
+      "name": "Вітальня-кухня",
+      "type": "kitchen",
+      "polygon": [
+        { "x": 0, "y": 0 },
+        { "x": 4.8, "y": 0 },
+        { "x": 4.8, "y": 6 },
+        { "x": 0, "y": 6 }
+      ]
+    },
+    {
+      "id": "room-bedroom",
+      "name": "Спальня",
+      "type": "bedroom",
+      "polygon": [
+        { "x": 4.8, "y": 0 },
+        { "x": 8.5, "y": 0 },
+        { "x": 8.5, "y": 3.6 },
+        { "x": 4.8, "y": 3.6 }
+      ]
+    },
+    {
+      "id": "room-hall",
+      "name": "Передпокій",
+      "type": "hall",
+      "polygon": [
+        { "x": 4.8, "y": 3.6 },
+        { "x": 6.5, "y": 3.6 },
+        { "x": 6.5, "y": 6 },
+        { "x": 4.8, "y": 6 }
+      ]
+    },
+    {
+      "id": "room-bathroom",
+      "name": "Ванна",
+      "type": "bathroom",
+      "polygon": [
+        { "x": 6.5, "y": 3.6 },
+        { "x": 8.5, "y": 3.6 },
+        { "x": 8.5, "y": 6 },
+        { "x": 6.5, "y": 6 }
+      ]
+    }
+  ],
+  "walls": [
+    { "id": "wall-1", "a": { "x": 0, "y": 0 }, "b": { "x": 4.8, "y": 0 }, "thickness": 0.2 },
+    { "id": "wall-2", "a": { "x": 4.8, "y": 0 }, "b": { "x": 8.5, "y": 0 }, "thickness": 0.2 },
+    { "id": "wall-3", "a": { "x": 8.5, "y": 0 }, "b": { "x": 8.5, "y": 3.6 }, "thickness": 0.2 },
+    { "id": "wall-4", "a": { "x": 8.5, "y": 3.6 }, "b": { "x": 8.5, "y": 6 }, "thickness": 0.2 },
+    { "id": "wall-5", "a": { "x": 6.5, "y": 6 }, "b": { "x": 8.5, "y": 6 }, "thickness": 0.2 },
+    { "id": "wall-6", "a": { "x": 4.8, "y": 6 }, "b": { "x": 6.5, "y": 6 }, "thickness": 0.2 },
+    { "id": "wall-7", "a": { "x": 0, "y": 6 }, "b": { "x": 4.8, "y": 6 }, "thickness": 0.2 },
+    { "id": "wall-8", "a": { "x": 0, "y": 0 }, "b": { "x": 0, "y": 6 }, "thickness": 0.2 },
+    { "id": "wall-9", "a": { "x": 4.8, "y": 0 }, "b": { "x": 4.8, "y": 3.6 }, "thickness": 0.2 },
+    { "id": "wall-10", "a": { "x": 4.8, "y": 3.6 }, "b": { "x": 4.8, "y": 6 }, "thickness": 0.2 },
+    { "id": "wall-11", "a": { "x": 4.8, "y": 3.6 }, "b": { "x": 6.5, "y": 3.6 }, "thickness": 0.2 },
+    { "id": "wall-12", "a": { "x": 6.5, "y": 3.6 }, "b": { "x": 8.5, "y": 3.6 }, "thickness": 0.2 },
+    { "id": "wall-13", "a": { "x": 6.5, "y": 3.6 }, "b": { "x": 6.5, "y": 6 }, "thickness": 0.2 }
+  ],
+  "openings": [
+    { "id": "open-entry", "wallId": "wall-6", "kind": "door", "offset": 0.4, "width": 0.9, "height": 2.1, "sill": 0 },
+    { "id": "open-living-door", "wallId": "wall-10", "kind": "door", "offset": 0.75, "width": 0.9, "height": 2.1, "sill": 0 },
+    { "id": "open-bedroom-door", "wallId": "wall-11", "kind": "door", "offset": 0.4, "width": 0.9, "height": 2.1, "sill": 0 },
+    { "id": "open-bath-door", "wallId": "wall-13", "kind": "door", "offset": 0.75, "width": 0.9, "height": 2.1, "sill": 0 },
+    { "id": "open-living-win1", "wallId": "wall-1", "kind": "window", "offset": 1.8, "width": 1.2, "height": 1.4, "sill": 0.9 },
+    { "id": "open-living-win2", "wallId": "wall-8", "kind": "window", "offset": 3.2, "width": 1.2, "height": 1.4, "sill": 0.9 },
+    { "id": "open-bedroom-win", "wallId": "wall-2", "kind": "window", "offset": 1.25, "width": 1.2, "height": 1.4, "sill": 0.9 }
+  ],
+  "elements": [
+    { "id": "el-panel", "kind": "panel", "pos": { "x": 5.1, "y": 5.8 }, "mountHeight": 1.5 },
+    { "id": "el-light-living", "kind": "light", "pos": { "x": 2.4, "y": 3.2 }, "mountHeight": 2.7 },
+    { "id": "el-light-bedroom", "kind": "light", "pos": { "x": 6.65, "y": 1.8 }, "mountHeight": 2.7 },
+    { "id": "el-light-hall", "kind": "light", "pos": { "x": 5.65, "y": 4.8 }, "mountHeight": 2.7 },
+    { "id": "el-light-bath", "kind": "light", "pos": { "x": 7.5, "y": 4.8 }, "mountHeight": 2.7 },
+    { "id": "el-sw-living", "kind": "switch", "pos": { "x": 4.6, "y": 4.2 }, "mountHeight": 0.9 },
+    { "id": "el-sw-bedroom", "kind": "switch", "pos": { "x": 5.4, "y": 3.4 }, "mountHeight": 0.9 },
+    { "id": "el-sw-hall", "kind": "switch", "pos": { "x": 6.2, "y": 5.8 }, "mountHeight": 0.9 },
+    { "id": "el-sock-lk-1", "kind": "socket", "pos": { "x": 0.2, "y": 1.0 }, "mountHeight": 1.1 },
+    { "id": "el-sock-lk-2", "kind": "socket", "pos": { "x": 0.2, "y": 2.0 }, "mountHeight": 1.1 },
+    { "id": "el-sock-lk-3", "kind": "socket", "pos": { "x": 2.8, "y": 0.2 }, "mountHeight": 0.3 },
+    { "id": "el-sock-lk-4", "kind": "socket", "pos": { "x": 0.2, "y": 4.8 }, "mountHeight": 0.3 },
+    { "id": "el-sock-lk-5", "kind": "socket", "pos": { "x": 2.5, "y": 5.8 }, "mountHeight": 0.3 },
+    { "id": "el-sock-bed-1", "kind": "socket", "pos": { "x": 5.1, "y": 0.2 }, "mountHeight": 0.3 },
+    { "id": "el-sock-bed-2", "kind": "socket", "pos": { "x": 8.3, "y": 0.9 }, "mountHeight": 0.3 },
+    { "id": "el-sock-bed-3", "kind": "socket", "pos": { "x": 8.3, "y": 2.7 }, "mountHeight": 0.3 },
+    { "id": "el-sock-bed-4", "kind": "socket", "pos": { "x": 6.8, "y": 3.4 }, "mountHeight": 0.3 },
+    { "id": "el-sock-hall-1", "kind": "socket", "pos": { "x": 6.3, "y": 4.2 }, "mountHeight": 0.3 },
+    { "id": "el-sock-bath-1", "kind": "socket", "pos": { "x": 8.3, "y": 4.3 }, "mountHeight": 1.1 },
+    { "id": "el-sock-bath-2", "kind": "socket", "pos": { "x": 8.3, "y": 5.3 }, "mountHeight": 0.3 },
+    { "id": "el-pwr-stove", "kind": "power", "preset": "stove", "powerW": 5000, "pos": { "x": 1.2, "y": 0.2 }, "mountHeight": 0.1 },
+    { "id": "el-pwr-boiler", "kind": "power", "preset": "boiler", "powerW": 2000, "pos": { "x": 7.7, "y": 3.8 }, "mountHeight": 1.8 },
+    { "id": "el-pwr-washer", "kind": "power", "preset": "washer", "powerW": 2200, "pos": { "x": 7.3, "y": 5.8 }, "mountHeight": 0.3 }
+  ]
+}

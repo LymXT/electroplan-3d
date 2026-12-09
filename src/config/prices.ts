@@ -1,0 +1,63 @@
+import { uk } from '../i18n/uk';
+
+export type PriceKey = keyof typeof uk.prices;
+
+export type PriceMap = Record<PriceKey, number>;
+
+export const DEFAULT_PRICES: PriceMap = {
+  cable_light: 32,
+  cable_socket: 48,
+  cable_power: 82,
+  breaker_6: 160,
+  breaker_10: 165,
+  breaker_16: 165,
+  breaker_20: 175,
+  breaker_25: 185,
+  breaker_32: 195,
+  main_breaker: 390,
+  rcd_40_30: 980,
+  panel_12: 650,
+  panel_18: 890,
+  panel_24: 1180,
+  panel_36: 1650,
+  panel_48: 2200,
+  socket_device: 185,
+  switch_device: 170,
+  light_point: 95,
+  power_outlet: 290,
+  backbox: 18,
+  junction_box: 65,
+  conduit: 14,
+  clips: 3.5,
+  install_point: 250,
+  install_meter: 45,
+};
+
+export const PRICE_UNITS: Record<PriceKey, string> = {
+  cable_light: uk.units.m,
+  cable_socket: uk.units.m,
+  cable_power: uk.units.m,
+  breaker_6: uk.units.pcs,
+  breaker_10: uk.units.pcs,
+  breaker_16: uk.units.pcs,
+  breaker_20: uk.units.pcs,
+  breaker_25: uk.units.pcs,
+  breaker_32: uk.units.pcs,
+  main_breaker: uk.units.pcs,
+  rcd_40_30: uk.units.pcs,
+  panel_12: uk.units.pcs,
+  panel_18: uk.units.pcs,
+  panel_24: uk.units.pcs,
+  panel_36: uk.units.pcs,
+  panel_48: uk.units.pcs,
+  socket_device: uk.units.pcs,
+  switch_device: uk.units.pcs,
+  light_point: uk.units.pcs,
+  power_outlet: uk.units.pcs,
+  backbox: uk.units.pcs,
+  junction_box: uk.units.pcs,
+  conduit: uk.units.m,
+  clips: uk.units.pcs,
+  install_point: uk.units.pcs,
+  install_meter: uk.units.m,
+};
